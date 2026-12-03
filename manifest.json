@@ -1,0 +1,12 @@
+{
+  "name": "BETBAJI777",
+  "short_name": "BETBAJI777",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071416",
+  "theme_color": "#071416",
+  "description": "BETBAJI777 Web App",
+  "icons": [
+    {"src":"apple-touch-icon.png","sizes":"180x180","type":"image/png","purpose":"any maskable"}
+  ]
+}
